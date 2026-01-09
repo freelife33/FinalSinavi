@@ -13,7 +13,7 @@ body{
     background-color: lightskyblue;
     float: left;
     width: 25%;
-    height: 720px;
+    height: 640px;
     
 }
 
@@ -21,7 +21,7 @@ body{
     background-color: darksalmon;
     float: right;
     width: 75%;
-    height: 720px;
+    height: 640px;
 }
 
 .footer{
@@ -53,9 +53,9 @@ border-radius: 10px;
 .kart{
     float: left;
     width: 20%;
-    height: 75px;
-    background-color: gray;
+    height: 450px;
+    background-color: lightseagreen;
     margin: 5px;
-    border: 2px solid lightseagreen;
+    border: 2px solid rgb(255, 255, 255);
     text-align: center;
 }

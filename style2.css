@@ -1,0 +1,87 @@
+body{
+  background-color: #6b6b6b;
+  color: white;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header{
+  background-color: #2aa198;
+  height: 110px;
+  text-align: center;
+  padding-top: 10px;
+}
+
+.okul{
+  font-size: 42px;
+  letter-spacing: 12px;
+}
+
+/* NAV */
+nav{
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+a{
+  text-decoration: none;
+  display: inline-block;
+  background-color: #003366;
+  color: #ffdd00;
+  padding: 6px 10px;
+  margin: 4px;
+  border-radius: 8px;
+}
+
+/* SOL PANEL */
+.solPanel{
+  background-color: #4aa3df;
+  float: left;
+  width: 28%;
+  height: 650px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+/* SAĞ İÇERİK */
+.sagIcerik{
+  background-color: #d98c7a;
+  float: right;
+  width: 72%;
+  height: 650px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+#sayfaBaslik{
+  color: #003366;
+  text-align: center;
+}
+
+/* KARTLAR */
+.kartlar{
+  margin-top: 30px;
+  text-align: center;
+}
+
+.kart{
+  float: left;
+  width: 30%;
+  height: 80px;
+  margin: 10px 1.5%;
+  background-color: #707070;
+  border: 2px solid #2aa198;
+  text-align: center;
+  line-height: 80px;
+  box-sizing: border-box;
+}
+
+/* FOOTER */
+.footer{
+  clear: both;
+  background-color: #2aa198;
+  height: 70px;
+  text-align: center;
+  line-height: 70px;
+}
